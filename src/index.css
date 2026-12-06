@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Surface Palette from Stitch Design */
+  --color-sand: #F4EFE6;
+  --color-cinnamon: #9A3412;
+  --color-olive: #3F6212;
+  --color-earth: #292524;
+
+  --color-primary: #9A3412;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFDBD1;
+  --color-on-primary-container: #3A0A00;
+
+  --color-secondary: #3F6212;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #D8E8C1;
+  --color-on-secondary-container: #102000;
+
+  --color-surface: #F4EFE6;
+  --color-surface-container-lowest: #FDFBF7;
+  --color-surface-container-low: #EFE9DD;
+  --color-surface-container: #E7E2D9;
+  --color-surface-container-high: #DED7CA;
+  --color-on-surface: #292524;
+  --color-on-surface-variant: #57423C;
+  --color-outline: #7A7770;
+  --color-outline-variant: #CAC6BE;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Radius */
+  --radius-arch: 9999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4EFE6;
+    color: #292524;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #9A3412;
+  }
+}
